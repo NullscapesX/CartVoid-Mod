@@ -1,0 +1,23 @@
+{
+	"schemaVersion": 1,
+	"id": "cartvoid",
+	"version": "${version}",
+	"name": "Cart Void",
+	"description": "Client-side visual: a black, rippling void appears in the crater left by a TNT minecart explosion.",
+	"authors": [
+		"Ken"
+	],
+	"license": "CC0-1.0",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.cartvoid.client.CartVoidClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
